@@ -1,0 +1,18 @@
+{
+  "defaultProvider": "strata",
+  "defaultModel": "qwen3.8-flash-next-unsloth-ud-iq3_xxs",
+  "defaultThinkingLevel": "xhigh",
+  "compaction": {
+    "enabled": true,
+    "reserveTokens": 65536,
+    "keepRecentTokens": 24576
+  },
+  "retry": {
+    "enabled": true,
+    "maxRetries": 3,
+    "baseDelayMs": 2000
+  },
+  "packages": [
+    "npm:pi-powerline-footer"
+  ]
+}
