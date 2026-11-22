@@ -2,7 +2,7 @@
   "$schema": "https://pi.dev/schemas/models.schema.json",
   "providers": {
     "strata": {
-      "baseUrl": "http://localhost:8080/v1",
+      "baseUrl": "http://ubuntu:8080/v1",
       "api": "openai-completions",
       "apiKey": "strata",
       "models": [

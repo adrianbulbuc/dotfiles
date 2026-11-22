@@ -14,5 +14,9 @@
   },
   "packages": [
     "npm:pi-powerline-footer"
-  ]
+  ],
+  "lastChangelogVersion": "1.6.0",
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:pi-powerline-footer\",\"scope\":\"user\"}": "0.22.0"
+  }
 }
