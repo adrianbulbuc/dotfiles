@@ -5,12 +5,7 @@
   "compaction": {
     "enabled": true,
     "reserveTokens": 65536,
-    "keepRecentTokens": 24576
-  },
-  "retry": {
-    "enabled": true,
-    "maxRetries": 3,
-    "baseDelayMs": 2000
+    "keepRecentTokens": 32768
   },
   "packages": [
     "npm:pi-powerline-footer"
