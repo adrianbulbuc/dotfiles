@@ -7,12 +7,12 @@
       "apiKey": "strata",
       "models": [
         {
-          "id": "qwen3.8-flash-next-unsloth-ud-iq3_xxs",
+          "id": "qwen3.8-flash-next-unsloth-ud-iq4_xs-v31",
           "name": "Qwen3.8-Flash-Next (IQ3)",
           "reasoning": true,
-          "input": ["text"],
+          "input": ["text", "image"],
           "contextWindow": 262144,
-          "maxTokens": 65536,
+          "maxTokens": 131072,
           "thinkingLevelMap": {
             "off": "none",
             "medium": "medium",
