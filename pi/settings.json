@@ -1,7 +1,6 @@
 {
   "defaultProvider": "strata",
-  "defaultModel": "qwen3.8-flash-next-unsloth-ud-iq4_xs-v31",
-  "defaultThinkingLevel": "xhigh",
+  "defaultModel": "qwen4-35b-a3b-ud-q4_k_xl",
   "compaction": {
     "reserveTokens": 65536,
     "keepRecentTokens": 32768
@@ -9,7 +8,7 @@
   "packages": [
     "npm:pi-powerline-footer"
   ],
-  "lastChangelogVersion": "1.7.0",
+  "lastChangelogVersion": "1.8.0",
   "extensionChangelogVersions": {
     "{\"source\":\"npm:pi-powerline-footer\",\"scope\":\"user\"}": "0.22.0"
   },
