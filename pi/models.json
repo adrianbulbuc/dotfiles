@@ -4,27 +4,48 @@
     "strata": {
       "baseUrl": "http://ubuntu:8080/v1",
       "api": "openai-completions",
-      "apiKey": "strata",
       "compat": {
         "thinkingFormat": "openai",
         "supportsReasoningEffort": true
       },
       "models": [
         {
-          "id": "qwen4-35b-a3b-ud-q4_k_xl",
-          "name": "Qwen4-35B-A3B (Q4)",
+          "id": "qwen4-35b-a3b-gsq-rco-iq3_xxs",
+          "name": "Qwen4-35B-A3B (IQ3)",
           "reasoning": true,
-          "input": ["text", "image"],
+          "input": [
+            "text",
+            "image"
+          ],
           "contextWindow": 262144,
-          "maxTokens": 131072
+          "maxTokens": 131072,
+          "thinkingLevelMap": {
+            "off": "none",
+            "minimal": null,
+            "low": "low",
+            "medium": null,
+            "high": "high",
+            "xhigh": "xhigh"
+          }
         },
         {
           "id": "qwen3.8-flash-next-unsloth-ud-iq4_xs-v31",
           "name": "Qwen3.8-Flash-Next (IQ3)",
           "reasoning": true,
-          "input": ["text", "image"],
+          "input": [
+            "text",
+            "image"
+          ],
           "contextWindow": 262144,
-          "maxTokens": 131072
+          "maxTokens": 131072,
+          "thinkingLevelMap": {
+            "off": "none",
+            "minimal": null,
+            "low": "low",
+            "medium": "medium",
+            "high": null,
+            "xhigh": "xhigh"
+          }
         }
       ]
     }
