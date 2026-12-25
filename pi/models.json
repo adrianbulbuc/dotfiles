@@ -1,51 +1,28 @@
 {
-  "$schema": "https://pi.dev/schemas/models.schema.json",
   "providers": {
     "strata": {
       "baseUrl": "http://ubuntu:8080/v1",
       "api": "openai-completions",
       "compat": {
-        "thinkingFormat": "openai",
-        "supportsReasoningEffort": true
+        "supportsDeveloperRole": false,
+        "supportsReasoningEffort": false
       },
       "models": [
         {
           "id": "qwen4-35b-a3b-gsq-rco-iq3_xxs",
           "name": "Qwen4-35B-A3B (IQ3)",
           "reasoning": true,
-          "input": [
-            "text",
-            "image"
-          ],
+          "input": ["text", "image"],
           "contextWindow": 262144,
-          "maxTokens": 131072,
-          "thinkingLevelMap": {
-            "off": "none",
-            "minimal": null,
-            "low": "low",
-            "medium": null,
-            "high": "high",
-            "xhigh": "xhigh"
-          }
+          "maxTokens": 65536
         },
         {
           "id": "qwen3.8-flash-next-unsloth-ud-iq4_xs-v31",
           "name": "Qwen3.8-Flash-Next (IQ3)",
           "reasoning": true,
-          "input": [
-            "text",
-            "image"
-          ],
+          "input": ["text", "image"],
           "contextWindow": 262144,
-          "maxTokens": 131072,
-          "thinkingLevelMap": {
-            "off": "none",
-            "minimal": null,
-            "low": "low",
-            "medium": "medium",
-            "high": null,
-            "xhigh": "xhigh"
-          }
+          "maxTokens": 65536
         }
       ]
     }
