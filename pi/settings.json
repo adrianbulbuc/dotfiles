@@ -1,7 +1,6 @@
 {
   "defaultProvider": "strata",
   "defaultModel": "qwen4-35b-a3b-gsq-rco-iq3_xxs",
-  "defaultThinkingLevel": "high",
   "compaction": {
     "reserveTokens": 65536,
     "keepRecentTokens": 20000
