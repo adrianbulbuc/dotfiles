@@ -5,12 +5,8 @@
     "reserveTokens": 65536,
     "keepRecentTokens": 20000
   },
-  "packages": [],
-  "lastChangelogVersion": "1.11.0",
-  "extensionChangelogVersions": {
-    "{\"source\":\"npm:pi-powerline-footer\",\"scope\":\"user\"}": "0.22.0"
-  },
   "hideThinkingBlock": true,
   "quietStartup": true,
-  "collapseChangelog": true
+  "collapseChangelog": true,
+  "lastChangelogVersion": "1.12.0"
 }
