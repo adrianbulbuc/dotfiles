@@ -9,7 +9,7 @@
       },
       "models": [
         {
-          "id": "qwen4-35b-a3b-gsq-rco-iq3_xxs",
+          "id": "qwen4-35b-a3b-ud-iq3_xxs",
           "name": "Qwen4-35B-A3B",
           "reasoning": true,
           "input": ["text", "image"],
@@ -17,8 +17,16 @@
           "maxTokens": 65536
         },
         {
-          "id": "qwen3.8-flash-next-unsloth-ud-iq4_xs-v31",
+          "id": "qwen3.8-flash-next-ud-iq3_xxs",
           "name": "Qwen3.8-Flash-Next",
+          "reasoning": true,
+          "input": ["text", "image"],
+          "contextWindow": 262144,
+          "maxTokens": 65536
+        },
+        {
+          "id": "nemochonk-nano-gsq-rco-iq3_xxs",
+          "name": "NemoChonk-Nano-95B-A7B",
           "reasoning": true,
           "input": ["text", "image"],
           "contextWindow": 262144,
